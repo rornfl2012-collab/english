@@ -1,0 +1,184 @@
+@import "tailwindcss";
+
+@theme {
+  /* Color Tokens */
+  --color-primary: #14213D;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #D9E2FF;
+  --color-on-primary-container: #0D1B36;
+  --color-secondary: #DCEBFA;
+  --color-on-secondary: #14213D;
+  --color-accent: #FF6B4A;
+  --color-on-accent: #14213D;
+  --color-accent-hover: #E85A3A;
+  --color-surface: #FFFFFF;
+  --color-surface-container-low: #FAF6F0;
+  --color-surface-container: #DCEBFA;
+  --color-surface-container-high: #EDF0FF;
+  --color-on-surface: #1F2937;
+  --color-on-surface-variant: #4B5563;
+  --color-outline: #C8C6C9;
+  --color-outline-variant: #E2E2EA;
+  --color-success: #15803D;
+  --color-on-success: #FFFFFF;
+
+  /* Border Radius Tokens */
+  --radius-sm: 4px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Spacing Tokens */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section-desktop: 96px;
+  --spacing-section-mobile: 56px;
+  --spacing-page-margin: 24px;
+
+  /* Font Family Tokens */
+  --font-display: "Poppins", sans-serif;
+  --font-headline: "Noto Sans KR", sans-serif;
+  --font-title: "Noto Sans KR", sans-serif;
+  --font-body: "Noto Sans KR", sans-serif;
+  --font-label: "Noto Sans KR", sans-serif;
+
+  /* Typography Scale Tokens */
+  --text-display-lg: 48px;
+  --text-display-lg--line-height: 56px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 700;
+
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 40px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-display-lg-mobile--font-weight: 700;
+
+  --text-headline-lg: 40px;
+  --text-headline-lg--line-height: 50px;
+  --text-headline-lg--letter-spacing: -0.5px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-lg-mobile: 28px;
+  --text-headline-lg-mobile--line-height: 36px;
+  --text-headline-lg-mobile--letter-spacing: -0.25px;
+  --text-headline-lg-mobile--font-weight: 700;
+
+  --text-headline-md: 30px;
+  --text-headline-md--line-height: 38px;
+  --text-headline-md--letter-spacing: -0.25px;
+  --text-headline-md--font-weight: 700;
+
+  --text-headline-sm: 22px;
+  --text-headline-sm--line-height: 30px;
+  --text-headline-sm--letter-spacing: 0px;
+  --text-headline-sm--font-weight: 700;
+
+  --text-title-lg: 18px;
+  --text-title-lg--line-height: 26px;
+  --text-title-lg--letter-spacing: 0px;
+  --text-title-lg--font-weight: 600;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 24px;
+  --text-title-md--letter-spacing: 0px;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 17px;
+  --text-body-lg--line-height: 28px;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 15px;
+  --text-body-md--line-height: 24px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 15px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-md: 13px;
+  --text-label-md--line-height: 18px;
+  --text-label-md--letter-spacing: 0.2px;
+  --text-label-md--font-weight: 600;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.2px;
+  --text-label-sm--font-weight: 500;
+
+  /* Transition Tokens */
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --ease-disclosure: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  details summary::-webkit-details-marker {
+    display: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+    }
+  }
+}
+
+.duration-state-change {
+  transition-duration: 150ms;
+}
+
+.duration-surface-enter {
+  transition-duration: 300ms;
+}
+
+.duration-disclosure {
+  transition-duration: 250ms;
+}
+
+@keyframes modalEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-modal-enter {
+  animation: modalEnter 220ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+@keyframes toastEnter {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 12px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+.animate-toast-enter {
+  animation: toastEnter 180ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
