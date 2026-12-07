@@ -125,7 +125,7 @@ export const CONTACT_INFO = {
 
 export const HERO_IMAGE = {
   src: '/src/assets/images/hero_speaking_portrait_1796653710819.jpg',
-  alt: 'GLOBAL TALK ENGLISH 라운지에서 영어로 대화하며 미소 짓는 수강생',
+  alt: 'GLOBAL TALK ENGLISH 라운지에서 원어민 강사 및 소그룹 수강생들과 영어로 대화하며 미소 짓는 모습',
 };
 
 export const NAV_ITEMS: NavItem[] = [
@@ -279,7 +279,7 @@ export const COURSES: CourseItem[] = [
     title: '기초 회화 스타터',
     subtitle: '영어 울렁증을 깨고 일상 문장을 만드는 첫 걸음',
     image: '/src/assets/images/course_basic_1796653711640.jpg',
-    imageAlt: 'Basic 회화 입문 수업 모습',
+    imageAlt: 'GLOBAL TALK ENGLISH 기초 회화 스타터(BASIC) 소그룹 영어 입문 수업 모습',
     features: [
       '주 2회 소그룹 회화 (50분)',
       '모바일 예습 콘텐츠 무제한',
@@ -300,7 +300,7 @@ export const COURSES: CourseItem[] = [
     title: 'Standard 인텐시브',
     subtitle: '직장인·대학생을 위한 주 3회 균형 커리큘럼',
     image: '/src/assets/images/course_standard_1796653713021.jpg',
-    imageAlt: 'Standard 인텐시브 소그룹 회화 모습',
+    imageAlt: 'GLOBAL TALK ENGLISH Standard 인텐시브 4인 소그룹 영어 토론 수업 모습',
     features: [
       '주 3회 소그룹 + 토론 클럽 (50분)',
       '주 1회 1:1 발음·문장 코칭 (30분)',
@@ -319,7 +319,7 @@ export const COURSES: CourseItem[] = [
     title: '1:1 비즈니스 마스터',
     subtitle: '해외 미팅·프레젠테이션·영어 면접 집중 대비',
     image: '/src/assets/images/course_premium_1796653713733.jpg',
-    imageAlt: 'Premium 1:1 비즈니스 집중 코칭 모습',
+    imageAlt: 'GLOBAL TALK ENGLISH 1:1 비즈니스 마스터 원어민 전담 영어 프레젠테이션 코칭 모습',
     features: [
       '전담 원어민 1:1 집중 세션',
       '실무 이메일·발표 스크립트 첨삭',

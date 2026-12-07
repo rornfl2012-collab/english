@@ -119,7 +119,11 @@ export function ReviewsModal({ open, onClose, onOpenConsult }: ReviewsModalProps
                 <div className="flex items-center gap-3">
                   <SmartImage
                     src={review.avatar}
-                    alt={`${review.author} 수강생 아바타`}
+                    alt={
+                      review.avatar
+                        ? `${review.author} 수강생(${review.role}) 프로필 사진`
+                        : `${review.author} 수강생(${review.role}) 프로필 이니셜`
+                    }
                     fallbackVariant="avatar"
                     avatarTone={review.avatarTone}
                     fallbackLabel={review.author}

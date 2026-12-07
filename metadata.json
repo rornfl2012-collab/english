@@ -1,6 +1,6 @@
 {
   "name": "GLOBAL TALK ENGLISH",
-  "description": "신뢰감 있는 글로벌 감성의 성인 영어 회화 브랜드 GLOBAL TALK ENGLISH. 소그룹 실전 회화, 1:1 코칭, 온·오프라인 자유 병행 커리큘럼을 만나보세요.",
+  "description": "GLOBAL TALK ENGLISH에서 최대 4인 소그룹 원어민 회화, 전담 1:1 코칭, 온·오프라인 자유 병행 커리큘럼을 만나보세요. 무료 레벨 진단으로 목표에 맞는 성인 영어 회화 코스를 확인해 보세요.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
