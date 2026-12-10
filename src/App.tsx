@@ -15,12 +15,19 @@ import { ReviewsModal } from './components/ReviewsModal';
 import { ReviewsSection } from './components/ReviewsSection';
 import { StatsBand } from './components/StatsBand';
 import { WhySection } from './components/WhySection';
-import { NAV_ITEMS, type CourseKey } from './data/siteData';
+import {
+  COURSE_KEY_TO_CONSULT_OPTION,
+  NAV_ITEMS,
+  type ConsultCourseOption,
+  type CourseKey,
+} from './data/siteData';
 
 export default function App() {
   const [activeSection, setActiveSection] = useState<string>('top');
+  const [selectedConsultCourse, setSelectedConsultCourse] = useState<ConsultCourseOption | ''>('');
+  const consultNameInputRef = useRef<HTMLInputElement | null>(null);
 
-  // Direct contact modal (no login / DB / payment / booking forms)
+  // Direct contact modal (phone / center guidance)
   const [contactOpen, setContactOpen] = useState(false);
   const [contactFocus, setContactFocus] = useState<ContactFocus>('all');
   const [contactCourse, setContactCourse] = useState<CourseKey | 'general'>('general');
@@ -140,6 +147,21 @@ export default function App() {
     []
   );
 
+  const scrollToConsultForm = useCallback((courseKey?: CourseKey) => {
+    if (courseKey) {
+      setSelectedConsultCourse(COURSE_KEY_TO_CONSULT_OPTION[courseKey]);
+    }
+    window.requestAnimationFrame(() => {
+      const el = document.getElementById('contact-cta');
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+      window.setTimeout(() => {
+        consultNameInputRef.current?.focus({ preventScroll: true });
+      }, 200);
+    });
+  }, []);
+
   const openProgram = useCallback((stepIndex = 0, tab: ProgramTab = 'steps') => {
     setProgramStepIndex(stepIndex);
     setProgramTab(tab);
@@ -150,12 +172,12 @@ export default function App() {
     <div className="min-h-screen overflow-x-clip bg-surface text-on-surface font-body antialiased selection:bg-secondary selection:text-primary pb-14 lg:pb-0">
       <Header
         activeSection={activeSection}
-        onOpenConsult={() => openContact({ focus: 'email' })}
+        onOpenConsult={() => scrollToConsultForm()}
         onOpenPhone={() => openContact({ focus: 'phone' })}
       />
 
       <main id="top">
-        <HeroSection onOpenConsult={() => openContact({ focus: 'email' })} />
+        <HeroSection onOpenConsult={() => scrollToConsultForm()} />
 
         <StatsBand onOpenCenters={() => setCentersOpen(true)} />
 
@@ -164,9 +186,7 @@ export default function App() {
         <MethodSection onOpenProgram={openProgram} />
 
         <CoursesSection
-          onSelectCourseConsult={(courseId) =>
-            openContact({ focus: 'all', course: courseId })
-          }
+          onSelectCourseConsult={(courseId) => scrollToConsultForm(courseId)}
         />
 
         <ReviewsSection onOpenAllReviews={() => setReviewsOpen(true)} />
@@ -174,8 +194,9 @@ export default function App() {
         <FaqSection onOpenAllFaq={() => setFaqOpen(true)} />
 
         <ClosingCtaSection
-          onOpenPhone={() => openContact({ focus: 'phone' })}
-          onOpenConsult={() => openContact({ focus: 'email' })}
+          selectedCourse={selectedConsultCourse}
+          onCourseChange={setSelectedConsultCourse}
+          nameInputRef={consultNameInputRef}
         />
       </main>
 
@@ -186,7 +207,7 @@ export default function App() {
 
       <FloatingCta
         onOpenPhone={() => openContact({ focus: 'phone' })}
-        onOpenConsult={() => openContact({ focus: 'email' })}
+        onOpenConsult={() => scrollToConsultForm()}
       />
 
       {/* Interactive Modals (user-triggered only) */}
@@ -203,13 +224,13 @@ export default function App() {
       <ReviewsModal
         open={reviewsOpen}
         onClose={() => setReviewsOpen(false)}
-        onOpenConsult={() => openContact({ focus: 'email' })}
+        onOpenConsult={() => scrollToConsultForm()}
       />
 
       <FaqModal
         open={faqOpen}
         onClose={() => setFaqOpen(false)}
-        onOpenConsult={() => openContact({ focus: 'email' })}
+        onOpenConsult={() => scrollToConsultForm()}
       />
 
       <ProgramModal
@@ -217,9 +238,7 @@ export default function App() {
         initialStepIndex={programStepIndex}
         initialTab={programTab}
         onClose={() => setProgramOpen(false)}
-        onBookWithRecommendation={(course, note) =>
-          openContact({ focus: 'email', course, note })
-        }
+        onBookWithRecommendation={(course) => scrollToConsultForm(course)}
       />
 
       <CentersModal

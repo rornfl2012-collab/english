@@ -1,72 +1,384 @@
-import { CONTACT_INFO } from '../data/siteData';
+import { useEffect, useRef, useState, type FormEvent, type RefObject } from 'react';
+import {
+  CONSULT_COURSE_OPTIONS,
+  CONSULT_LEVEL_OPTIONS,
+  CONTACT_INFO,
+  type ConsultCourseOption,
+} from '../data/siteData';
 
 interface ClosingCtaSectionProps {
-  onOpenPhone: () => void;
-  onOpenConsult: () => void;
+  selectedCourse: ConsultCourseOption | '';
+  onCourseChange: (course: ConsultCourseOption | '') => void;
+  nameInputRef: RefObject<HTMLInputElement | null>;
 }
 
-export function ClosingCtaSection({ onOpenPhone, onOpenConsult }: ClosingCtaSectionProps) {
+interface FeedbackState {
+  message: string;
+  showActions: boolean;
+}
+
+export function ClosingCtaSection({
+  selectedCourse,
+  onCourseChange,
+  nameInputRef,
+}: ClosingCtaSectionProps) {
+  const [name, setName] = useState('');
+  const [phone, setPhone] = useState('');
+  const [level, setLevel] = useState('');
+  const [consent, setConsent] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [feedback, setFeedback] = useState<FeedbackState | null>(null);
+  const [mailtoHref, setMailtoHref] = useState<string>(
+    `mailto:${CONTACT_INFO.consultRecipientEmail}`
+  );
+  const [lastSummaryText, setLastSummaryText] = useState('');
+  const [copied, setCopied] = useState(false);
+  const copyTimerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (copyTimerRef.current !== null) {
+        window.clearTimeout(copyTimerRef.current);
+      }
+    };
+  }, []);
+
+  const handleCopySummary = async () => {
+    if (!lastSummaryText) return;
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(lastSummaryText);
+      } else {
+        const textarea = document.createElement('textarea');
+        textarea.value = lastSummaryText;
+        textarea.setAttribute('readonly', '');
+        textarea.className = 'fixed -left-[9999px]';
+        document.body.appendChild(textarea);
+        textarea.select();
+        document.execCommand('copy');
+        document.body.removeChild(textarea);
+      }
+      setCopied(true);
+      if (copyTimerRef.current !== null) {
+        window.clearTimeout(copyTimerRef.current);
+      }
+      copyTimerRef.current = window.setTimeout(() => {
+        setCopied(false);
+        copyTimerRef.current = null;
+      }, 2000);
+    } catch {
+      setCopied(false);
+    }
+  };
+
+  const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+
+    const trimmedName = name.trim();
+    const trimmedPhone = phone.trim();
+
+    if (!trimmedName || !trimmedPhone || !level || !selectedCourse) {
+      setFeedback({
+        message: '이름, 휴대전화번호, 현재 영어 수준, 관심 코스를 모두 입력·선택해 주세요.',
+        showActions: false,
+      });
+      return;
+    }
+
+    if (!consent) {
+      setFeedback({
+        message: '개인정보 수집 및 이용 동의에 체크해 주세요.',
+        showActions: false,
+      });
+      return;
+    }
+
+    const subject = `[GLOBAL TALK] 무료 상담 신청 - ${trimmedName}`;
+    const bodyLines = [
+      'GLOBAL TALK ENGLISH 무료 상담 신청서',
+      '',
+      `- 이름: ${trimmedName}`,
+      `- 휴대전화번호: ${trimmedPhone}`,
+      `- 현재 영어 수준: ${level}`,
+      `- 관심 코스: ${selectedCourse}`,
+    ];
+    const summaryText = bodyLines.join('\n');
+    const mailtoUrl = `mailto:${CONTACT_INFO.consultRecipientEmail}?subject=${encodeURIComponent(
+      subject
+    )}&body=${encodeURIComponent(summaryText)}`;
+
+    setLastSummaryText(summaryText);
+    setMailtoHref(mailtoUrl);
+    setCopied(false);
+    setIsSubmitting(true);
+    setFeedback({
+      message: '상담 신청 내용을 전송하고 있습니다...',
+      showActions: false,
+    });
+
+    try {
+      const response = await fetch(
+        `https://formsubmit.co/ajax/${CONTACT_INFO.consultRecipientEmail}`,
+        {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            Accept: 'application/json',
+          },
+          body: JSON.stringify({
+            _subject: subject,
+            이름: trimmedName,
+            휴대전화번호: trimmedPhone,
+            현재영어수준: level,
+            관심코스: selectedCourse,
+          }),
+        }
+      );
+
+      if (!response.ok) {
+        throw new Error(`HTTP ${response.status}`);
+      }
+      await response.json();
+
+      setFeedback({
+        message: '무료 상담 신청이 정상 접수되었습니다. 빠른 시일 내에 연락드리겠습니다.',
+        showActions: false,
+      });
+      setName('');
+      setPhone('');
+      setLevel('');
+      onCourseChange('');
+      setConsent(false);
+    } catch {
+      setFeedback({
+        message: '메일 앱으로 바로 연결해 드립니다. (창이 열리지 않으면 아래 버튼을 눌러 전송해 주세요.)',
+        showActions: true,
+      });
+      const tempLink = document.createElement('a');
+      tempLink.href = mailtoUrl;
+      tempLink.target = '_blank';
+      tempLink.rel = 'noopener noreferrer';
+      document.body.appendChild(tempLink);
+      tempLink.click();
+      document.body.removeChild(tempLink);
+    } finally {
+      setIsSubmitting(false);
+    }
+  };
+
   return (
     <section
       id="contact-cta"
-      className="scroll-mt-20 bg-gradient-to-r from-accent to-accent-hover text-on-accent py-16"
+      className="scroll-mt-20 bg-gradient-to-r from-accent to-accent-hover py-section-mobile lg:py-section-desktop"
     >
-      <div className="max-w-[1200px] mx-auto px-4 md:px-6 text-center flex flex-col items-center gap-gutter-lg">
-        <div className="flex flex-col gap-gutter-sm max-w-2xl">
-          <h2 className="font-headline text-headline-md text-primary text-balance">
-            지금, 영어가 입에서 나오는 경험을 시작하세요
-          </h2>
-          <p className="font-body text-body-lg text-primary text-pretty">
-            복잡한 회원가입이나 입력 폼 없이, 전화 한 통 또는 이메일로 바로 맞춤 코스 상담을 받으실 수 있습니다.
-          </p>
-        </div>
+      <div className="max-w-[1200px] mx-auto px-4 md:px-6">
+        <div className="max-w-2xl mx-auto rounded-lg bg-surface border border-outline-variant shadow-lg p-6 md:p-10 text-on-surface">
+          <div className="flex flex-col gap-gutter-xs pb-5 border-b border-outline-variant">
+            <h2 className="font-headline text-headline-md text-primary text-balance">
+              무료 상담 신청서
+            </h2>
+            <p className="font-body text-body-md text-on-surface-variant text-pretty">
+              아래 항목을 입력해 주세요. 신청 완료 시 담당 컨설턴트가 확인 후 빠르게 연락드립니다.
+            </p>
+          </div>
 
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-gutter-md w-full sm:w-auto">
-          <button
-            type="button"
-            onClick={onOpenPhone}
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-8 py-3.5 rounded-full bg-primary text-on-primary hover:opacity-90 transition-opacity duration-state-change shadow-sm cursor-pointer whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+          <form
+            id="consultation-form"
+            onSubmit={handleSubmit}
+            className="pt-6 flex flex-col gap-gutter-md"
+            noValidate
           >
-            <svg
-              aria-hidden="true"
-              className="w-4 h-4 shrink-0"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth={2}
-              viewBox="0 0 24 24"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"
-              />
-            </svg>
-            <span className="font-label text-label-lg tabular-nums">
-              전화 상담 ({CONTACT_INFO.phone})
-            </span>
-          </button>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <div className="flex flex-col gap-gutter-xs">
+                <label
+                  htmlFor="consult-name"
+                  className="font-label text-label-md text-primary"
+                >
+                  이름
+                </label>
+                <input
+                  ref={nameInputRef}
+                  id="consult-name"
+                  name="name"
+                  type="text"
+                  required
+                  value={name}
+                  onChange={(event) => {
+                    setName(event.target.value);
+                    if (feedback) setFeedback(null);
+                  }}
+                  placeholder="성함을 입력해 주세요"
+                  className="w-full rounded-md border border-outline-variant bg-surface px-4 py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20"
+                />
+              </div>
 
-          <button
-            type="button"
-            onClick={onOpenConsult}
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-8 py-3.5 rounded-full bg-surface text-primary hover:bg-surface-container transition-colors duration-state-change shadow-sm cursor-pointer whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
-          >
-            <svg
-              aria-hidden="true"
-              className="w-4 h-4 shrink-0"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth={2}
-              viewBox="0 0 24 24"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"
+              <div className="flex flex-col gap-gutter-xs">
+                <label
+                  htmlFor="consult-phone"
+                  className="font-label text-label-md text-primary"
+                >
+                  휴대전화번호
+                </label>
+                <input
+                  id="consult-phone"
+                  name="phone"
+                  type="tel"
+                  required
+                  value={phone}
+                  onChange={(event) => {
+                    setPhone(event.target.value);
+                    if (feedback) setFeedback(null);
+                  }}
+                  placeholder="010-0000-0000"
+                  className="w-full rounded-md border border-outline-variant bg-surface px-4 py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant tabular-nums focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20"
+                />
+              </div>
+
+              <div className="flex flex-col gap-gutter-xs">
+                <label
+                  htmlFor="consult-level"
+                  className="font-label text-label-md text-primary"
+                >
+                  현재 영어 수준
+                </label>
+                <select
+                  id="consult-level"
+                  name="level"
+                  required
+                  value={level}
+                  onChange={(event) => {
+                    setLevel(event.target.value);
+                    if (feedback) setFeedback(null);
+                  }}
+                  className={`w-full rounded-md border border-outline-variant bg-surface px-4 py-3 font-body text-body-md focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 ${
+                    level ? 'text-on-surface' : 'text-on-surface-variant'
+                  }`}
+                >
+                  <option value="" disabled>
+                    수준을 선택해 주세요
+                  </option>
+                  {CONSULT_LEVEL_OPTIONS.map((option) => (
+                    <option key={option} value={option} className="text-on-surface">
+                      {option}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              <div className="flex flex-col gap-gutter-xs">
+                <label
+                  htmlFor="consult-course"
+                  className="font-label text-label-md text-primary"
+                >
+                  관심 코스
+                </label>
+                <select
+                  id="consult-course"
+                  name="course"
+                  required
+                  value={selectedCourse}
+                  onChange={(event) => {
+                    onCourseChange(event.target.value as ConsultCourseOption | '');
+                    if (feedback) setFeedback(null);
+                  }}
+                  className={`w-full rounded-md border border-outline-variant bg-surface px-4 py-3 font-body text-body-md focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 ${
+                    selectedCourse ? 'text-on-surface' : 'text-on-surface-variant'
+                  }`}
+                >
+                  <option value="" disabled>
+                    코스를 선택해 주세요
+                  </option>
+                  {CONSULT_COURSE_OPTIONS.map((option) => (
+                    <option key={option} value={option} className="text-on-surface">
+                      {option}
+                    </option>
+                  ))}
+                </select>
+              </div>
+            </div>
+
+            <label className="rounded-md bg-surface-container-low border border-outline-variant px-4 py-3.5 flex items-center gap-gutter-sm cursor-pointer">
+              <input
+                id="consult-consent"
+                name="consent"
+                type="checkbox"
+                required
+                checked={consent}
+                onChange={(event) => {
+                  setConsent(event.target.checked);
+                  if (feedback) setFeedback(null);
+                }}
+                className="w-4 h-4 rounded-sm border-outline text-primary accent-primary focus:ring-primary shrink-0"
               />
-            </svg>
-            <span className="font-label text-label-lg">이메일 상담 신청</span>
-          </button>
+              <span className="font-body text-body-md text-on-surface">
+                상담 일정 안내를 위한 개인정보 수집 및 이용에 동의합니다.
+              </span>
+            </label>
+
+            {feedback && (
+              <div
+                id="consult-feedback"
+                role="status"
+                aria-live="polite"
+                className="rounded-md bg-surface-container p-4 flex flex-col gap-gutter-sm text-primary"
+              >
+                <p id="consult-feedback-text" className="font-label text-label-md">
+                  {feedback.message}
+                </p>
+                {feedback.showActions && (
+                  <div
+                    id="consult-fallback-actions"
+                    className="flex flex-wrap items-center gap-gutter-sm"
+                  >
+                    <a
+                      id="consult-mailto-link"
+                      href={mailtoHref}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center justify-center px-4 py-2 rounded-full bg-primary text-on-primary font-label text-label-md hover:opacity-90 transition-opacity duration-state-change"
+                    >
+                      메일 앱으로 직접 보내기
+                    </a>
+                    <button
+                      id="consult-copy-btn"
+                      type="button"
+                      onClick={handleCopySummary}
+                      className="inline-flex items-center justify-center px-4 py-2 rounded-full bg-surface text-primary border border-primary font-label text-label-md hover:bg-surface-container-low transition-colors duration-state-change cursor-pointer"
+                    >
+                      {copied ? '복사 완료!' : '신청 내용 복사하기'}
+                    </button>
+                  </div>
+                )}
+              </div>
+            )}
+
+            <button
+              id="consult-submit-btn"
+              type="submit"
+              disabled={isSubmitting}
+              className="w-full inline-flex items-center justify-center gap-gutter-sm px-6 py-4 rounded-full bg-primary text-on-primary hover:opacity-90 transition-opacity duration-state-change shadow-sm cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+            >
+              <span className="font-label text-label-lg">무료 상담 신청하기</span>
+              <svg
+                aria-hidden="true"
+                className="w-5 h-5 shrink-0"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth={2}
+                viewBox="0 0 24 24"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"
+                />
+              </svg>
+            </button>
+
+            <p className="font-label text-label-sm text-on-surface-variant text-center">
+              * 입력하신 정보는 무료 상담 및 레벨 진단 안내 목적으로만 안전하게 사용됩니다.
+            </p>
+          </form>
         </div>
       </div>
     </section>

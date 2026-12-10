@@ -117,10 +117,33 @@ export const CONTACT_INFO = {
   email: 'consult@globaltalk.example',
   emailHref:
     'mailto:consult@globaltalk.example?subject=%5BGLOBAL%20TALK%5D%20%EB%AC%B4%EB%A3%8C%20%EC%83%81%EB%8B%B4%20%EC%8B%A0%EC%B2%AD',
+  consultRecipientEmail: 'rornfl2012@gmail.com',
   address: '서울특별시 강남구 테헤란로 000 (예시)',
   weekdayHours: '07:00 — 22:00',
   saturdayHours: '09:00 — 18:00',
   closedNotice: '일요일 · 공휴일 휴무',
+};
+
+export const CONSULT_LEVEL_OPTIONS = [
+  '입문 (기초 단어·문장)',
+  '초급 (간단한 일상 회화)',
+  '중급 (비즈니스·자유 토론)',
+  '고급 (유창성·발표 교정)',
+] as const;
+
+export const CONSULT_COURSE_OPTIONS = [
+  '기초 회화 스타터 (Basic)',
+  'Standard 인텐시브 (추천)',
+  '1:1 비즈니스 마스터 (Premium)',
+  '1:1 무료 레벨 진단 먼저 받기',
+] as const;
+
+export type ConsultCourseOption = (typeof CONSULT_COURSE_OPTIONS)[number];
+
+export const COURSE_KEY_TO_CONSULT_OPTION: Record<CourseKey, ConsultCourseOption> = {
+  basic: '기초 회화 스타터 (Basic)',
+  standard: 'Standard 인텐시브 (추천)',
+  premium: '1:1 비즈니스 마스터 (Premium)',
 };
 
 export const HERO_IMAGE = {

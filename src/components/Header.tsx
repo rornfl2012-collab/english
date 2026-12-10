@@ -277,7 +277,7 @@ export function Header({ activeSection, onOpenConsult, onOpenPhone }: HeaderProp
               }}
               className="inline-flex items-center justify-center py-3 rounded-full bg-accent text-on-accent hover:bg-accent-hover transition-colors font-label text-label-lg cursor-pointer"
             >
-              이메일 문의
+              무료 상담
             </button>
           </div>
         </div>
