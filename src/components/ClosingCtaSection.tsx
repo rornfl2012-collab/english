@@ -115,7 +115,7 @@ export function ClosingCtaSection({
         },
         body: JSON.stringify({
           access_key: WEB3FORMS_ACCESS_KEY,
-          subject: `[GLOBAL TALK ENGLISH] 무료 상담 신청 - ${trimmedName}`,
+          subject: 'GLOBAL TALK ENGLISH 상담신청',
           from_name: 'GLOBAL TALK ENGLISH',
           replyto: trimmedEmail,
           name: trimmedName,
@@ -127,10 +127,55 @@ export function ClosingCtaSection({
         }),
       });
 
-      const data = (await response.json()) as { success?: boolean; message?: string };
+      const rawText = await response.text();
+      let data: { success?: boolean; message?: string } | null = null;
+      try {
+        data = rawText ? (JSON.parse(rawText) as { success?: boolean; message?: string }) : null;
+      } catch (parseErr) {
+        console.error(
+          '[Web3Forms] JSON 파싱 오류:',
+          parseErr,
+          'HTTP:',
+          response.status,
+          'Body:',
+          rawText
+        );
+      }
 
-      if (!response.ok || data?.success !== true) {
-        throw new Error(data?.message || '이메일 발송 응답 오류');
+      const apiSuccess = Boolean(data && data.success === true);
+      const apiMessage = data && data.message ? String(data.message) : '';
+      console.info('[Web3Forms] 응답 확인:', {
+        httpStatus: response.status,
+        ok: response.ok,
+        success: apiSuccess,
+        message: apiMessage,
+      });
+
+      if (!response.ok || !apiSuccess) {
+        const lowerMsg = apiMessage.toLowerCase();
+        const apiError = new Error(apiMessage || `HTTP ${response.status}`) as Error & {
+          httpStatus?: number;
+          errorType?: 'RATE_LIMIT' | 'INVALID_KEY' | 'API_ERROR';
+        };
+        apiError.httpStatus = response.status;
+        if (
+          response.status === 429 ||
+          lowerMsg.includes('limit') ||
+          lowerMsg.includes('too many')
+        ) {
+          apiError.errorType = 'RATE_LIMIT';
+        } else if (
+          response.status === 400 ||
+          response.status === 401 ||
+          response.status === 403 ||
+          lowerMsg.includes('access_key') ||
+          lowerMsg.includes('key')
+        ) {
+          apiError.errorType = 'INVALID_KEY';
+        } else {
+          apiError.errorType = 'API_ERROR';
+        }
+        throw apiError;
       }
 
       setFeedback({
@@ -145,9 +190,21 @@ export function ClosingCtaSection({
       onCourseChange('');
       setMessage('');
       setConsent(false);
-    } catch {
+    } catch (err) {
+      console.error('[Web3Forms] 발송 실패:', err);
+      const typedErr = err as { errorType?: 'RATE_LIMIT' | 'INVALID_KEY' | 'API_ERROR' } | null;
+      let userMsg = `이메일 발송에 실패했습니다. 잠시 후 다시 시도하시거나 대표전화(${CONTACT_INFO.phone})로 문의해 주세요.`;
+      if (!typedErr || !typedErr.errorType) {
+        userMsg =
+          '네트워크 연결 오류로 이메일을 발송하지 못했습니다. 인터넷 연결을 확인한 뒤 다시 시도해 주세요.';
+      } else if (typedErr.errorType === 'INVALID_KEY') {
+        userMsg =
+          '이메일 발송 인증 키(Access Key)가 올바르지 않거나 활성화되지 않아 발송에 실패했습니다.';
+      } else if (typedErr.errorType === 'RATE_LIMIT') {
+        userMsg = '단시간 내 요청이 많아 전송이 제한되었습니다. 잠시 후 다시 시도해 주세요.';
+      }
       setFeedback({
-        message: `이메일 발송에 실패했습니다. 잠시 후 다시 시도하시거나 대표전화(${CONTACT_INFO.phone})로 문의해 주세요.`,
+        message: userMsg,
         isError: true,
       });
     } finally {
