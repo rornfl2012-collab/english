@@ -1,10 +1,15 @@
-import { useEffect, useRef, useState, type FormEvent, type RefObject } from 'react';
+import { useState, type FormEvent, type RefObject } from 'react';
 import {
   CONSULT_COURSE_OPTIONS,
   CONSULT_LEVEL_OPTIONS,
   CONTACT_INFO,
   type ConsultCourseOption,
 } from '../data/siteData';
+
+// ※ 실제 메일 발송을 위해 환경 변수(VITE_WEB3FORMS_ACCESS_KEY) 또는 아래 값에
+// https://web3forms.com 에서 발급받은 공개용 Access Key를 입력해야 합니다.
+const WEB3FORMS_ACCESS_KEY =
+  import.meta.env.VITE_WEB3FORMS_ACCESS_KEY || 'YOUR_WEB3FORMS_ACCESS_KEY';
 
 interface ClosingCtaSectionProps {
   selectedCourse: ConsultCourseOption | '';
@@ -14,7 +19,7 @@ interface ClosingCtaSectionProps {
 
 interface FeedbackState {
   message: string;
-  showActions: boolean;
+  isError: boolean;
 }
 
 export function ClosingCtaSection({
@@ -24,63 +29,56 @@ export function ClosingCtaSection({
 }: ClosingCtaSectionProps) {
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
+  const [email, setEmail] = useState('');
   const [level, setLevel] = useState('');
+  const [message, setMessage] = useState('');
   const [consent, setConsent] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [feedback, setFeedback] = useState<FeedbackState | null>(null);
-  const [mailtoHref, setMailtoHref] = useState<string>(
-    `mailto:${CONTACT_INFO.consultRecipientEmail}`
-  );
-  const [lastSummaryText, setLastSummaryText] = useState('');
-  const [copied, setCopied] = useState(false);
-  const copyTimerRef = useRef<number | null>(null);
 
-  useEffect(() => {
-    return () => {
-      if (copyTimerRef.current !== null) {
-        window.clearTimeout(copyTimerRef.current);
-      }
-    };
-  }, []);
-
-  const handleCopySummary = async () => {
-    if (!lastSummaryText) return;
-    try {
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        await navigator.clipboard.writeText(lastSummaryText);
-      } else {
-        const textarea = document.createElement('textarea');
-        textarea.value = lastSummaryText;
-        textarea.setAttribute('readonly', '');
-        textarea.className = 'fixed -left-[9999px]';
-        document.body.appendChild(textarea);
-        textarea.select();
-        document.execCommand('copy');
-        document.body.removeChild(textarea);
-      }
-      setCopied(true);
-      if (copyTimerRef.current !== null) {
-        window.clearTimeout(copyTimerRef.current);
-      }
-      copyTimerRef.current = window.setTimeout(() => {
-        setCopied(false);
-        copyTimerRef.current = null;
-      }, 2000);
-    } catch {
-      setCopied(false);
-    }
+  const clearFeedback = () => {
+    if (feedback) setFeedback(null);
   };
 
   const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
+    if (isSubmitting) return;
 
     const trimmedName = name.trim();
     const trimmedPhone = phone.trim();
+    const trimmedEmail = email.trim();
+    const trimmedMessage = message.trim();
 
-    if (!trimmedName || !trimmedPhone || !level || !selectedCourse) {
+    if (
+      !trimmedName ||
+      !trimmedPhone ||
+      !trimmedEmail ||
+      !level ||
+      !selectedCourse ||
+      !trimmedMessage
+    ) {
       setFeedback({
-        message: '이름, 휴대전화번호, 현재 영어 수준, 관심 코스를 모두 입력·선택해 주세요.',
-        showActions: false,
+        message:
+          '이름, 휴대전화번호, 이메일, 현재 영어 수준, 관심 코스, 상담 내용을 모두 입력·선택해 주세요.',
+        isError: true,
+      });
+      return;
+    }
+
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailPattern.test(trimmedEmail)) {
+      setFeedback({
+        message: '올바른 이메일 주소 형식을 입력해 주세요.',
+        isError: true,
+      });
+      return;
+    }
+
+    const phoneDigits = trimmedPhone.replace(/[^0-9]/g, '');
+    if (phoneDigits.length < 9) {
+      setFeedback({
+        message: '올바른 휴대전화번호를 입력해 주세요.',
+        isError: true,
       });
       return;
     }
@@ -88,79 +86,70 @@ export function ClosingCtaSection({
     if (!consent) {
       setFeedback({
         message: '개인정보 수집 및 이용 동의에 체크해 주세요.',
-        showActions: false,
+        isError: true,
       });
       return;
     }
 
-    const subject = `[GLOBAL TALK] 무료 상담 신청 - ${trimmedName}`;
-    const bodyLines = [
-      'GLOBAL TALK ENGLISH 무료 상담 신청서',
-      '',
-      `- 이름: ${trimmedName}`,
-      `- 휴대전화번호: ${trimmedPhone}`,
-      `- 현재 영어 수준: ${level}`,
-      `- 관심 코스: ${selectedCourse}`,
-    ];
-    const summaryText = bodyLines.join('\n');
-    const mailtoUrl = `mailto:${CONTACT_INFO.consultRecipientEmail}?subject=${encodeURIComponent(
-      subject
-    )}&body=${encodeURIComponent(summaryText)}`;
+    if (!WEB3FORMS_ACCESS_KEY || WEB3FORMS_ACCESS_KEY === 'YOUR_WEB3FORMS_ACCESS_KEY') {
+      setFeedback({
+        message:
+          '이메일 발송 설정(Web3Forms Access Key)이 아직 완료되지 않아 신청서를 전송할 수 없습니다. 관리자에게 문의해 주세요.',
+        isError: true,
+      });
+      return;
+    }
 
-    setLastSummaryText(summaryText);
-    setMailtoHref(mailtoUrl);
-    setCopied(false);
     setIsSubmitting(true);
     setFeedback({
       message: '상담 신청 내용을 전송하고 있습니다...',
-      showActions: false,
+      isError: false,
     });
 
     try {
-      const response = await fetch(
-        `https://formsubmit.co/ajax/${CONTACT_INFO.consultRecipientEmail}`,
-        {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            Accept: 'application/json',
-          },
-          body: JSON.stringify({
-            _subject: subject,
-            이름: trimmedName,
-            휴대전화번호: trimmedPhone,
-            현재영어수준: level,
-            관심코스: selectedCourse,
-          }),
-        }
-      );
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          access_key: WEB3FORMS_ACCESS_KEY,
+          subject: `[GLOBAL TALK ENGLISH] 무료 상담 신청 - ${trimmedName}`,
+          from_name: 'GLOBAL TALK ENGLISH',
+          replyto: trimmedEmail,
+          name: trimmedName,
+          phone: trimmedPhone,
+          email: trimmedEmail,
+          level,
+          course: selectedCourse,
+          message: trimmedMessage,
+        }),
+      });
 
-      if (!response.ok) {
-        throw new Error(`HTTP ${response.status}`);
+      const data = (await response.json()) as { success?: boolean; message?: string };
+
+      if (!response.ok || data?.success !== true) {
+        throw new Error(data?.message || '이메일 발송 응답 오류');
       }
-      await response.json();
 
       setFeedback({
-        message: '무료 상담 신청이 정상 접수되었습니다. 빠른 시일 내에 연락드리겠습니다.',
-        showActions: false,
+        message:
+          '무료 상담 신청이 정상적으로 발송되었습니다. 담당 컨설턴트 확인 후 빠르게 연락드리겠습니다.',
+        isError: false,
       });
       setName('');
       setPhone('');
+      setEmail('');
       setLevel('');
       onCourseChange('');
+      setMessage('');
       setConsent(false);
     } catch {
       setFeedback({
-        message: '메일 앱으로 바로 연결해 드립니다. (창이 열리지 않으면 아래 버튼을 눌러 전송해 주세요.)',
-        showActions: true,
+        message: `이메일 발송에 실패했습니다. 잠시 후 다시 시도하시거나 대표전화(${CONTACT_INFO.phone})로 문의해 주세요.`,
+        isError: true,
       });
-      const tempLink = document.createElement('a');
-      tempLink.href = mailtoUrl;
-      tempLink.target = '_blank';
-      tempLink.rel = 'noopener noreferrer';
-      document.body.appendChild(tempLink);
-      tempLink.click();
-      document.body.removeChild(tempLink);
     } finally {
       setIsSubmitting(false);
     }
@@ -205,7 +194,7 @@ export function ClosingCtaSection({
                   value={name}
                   onChange={(event) => {
                     setName(event.target.value);
-                    if (feedback) setFeedback(null);
+                    clearFeedback();
                   }}
                   placeholder="성함을 입력해 주세요"
                   className="w-full rounded-md border border-outline-variant bg-surface px-4 py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20"
@@ -227,13 +216,37 @@ export function ClosingCtaSection({
                   value={phone}
                   onChange={(event) => {
                     setPhone(event.target.value);
-                    if (feedback) setFeedback(null);
+                    clearFeedback();
                   }}
                   placeholder="010-0000-0000"
                   className="w-full rounded-md border border-outline-variant bg-surface px-4 py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant tabular-nums focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20"
                 />
               </div>
+            </div>
 
+            <div className="flex flex-col gap-gutter-xs">
+              <label
+                htmlFor="consult-email"
+                className="font-label text-label-md text-primary"
+              >
+                이메일
+              </label>
+              <input
+                id="consult-email"
+                name="email"
+                type="email"
+                required
+                value={email}
+                onChange={(event) => {
+                  setEmail(event.target.value);
+                  clearFeedback();
+                }}
+                placeholder="답변받으실 이메일 주소를 입력해 주세요"
+                className="w-full rounded-md border border-outline-variant bg-surface px-4 py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20"
+              />
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
               <div className="flex flex-col gap-gutter-xs">
                 <label
                   htmlFor="consult-level"
@@ -248,7 +261,7 @@ export function ClosingCtaSection({
                   value={level}
                   onChange={(event) => {
                     setLevel(event.target.value);
-                    if (feedback) setFeedback(null);
+                    clearFeedback();
                   }}
                   className={`w-full rounded-md border border-outline-variant bg-surface px-4 py-3 font-body text-body-md focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 ${
                     level ? 'text-on-surface' : 'text-on-surface-variant'
@@ -279,7 +292,7 @@ export function ClosingCtaSection({
                   value={selectedCourse}
                   onChange={(event) => {
                     onCourseChange(event.target.value as ConsultCourseOption | '');
-                    if (feedback) setFeedback(null);
+                    clearFeedback();
                   }}
                   className={`w-full rounded-md border border-outline-variant bg-surface px-4 py-3 font-body text-body-md focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 ${
                     selectedCourse ? 'text-on-surface' : 'text-on-surface-variant'
@@ -297,6 +310,28 @@ export function ClosingCtaSection({
               </div>
             </div>
 
+            <div className="flex flex-col gap-gutter-xs">
+              <label
+                htmlFor="consult-message"
+                className="font-label text-label-md text-primary"
+              >
+                상담 내용
+              </label>
+              <textarea
+                id="consult-message"
+                name="message"
+                rows={3}
+                required
+                value={message}
+                onChange={(event) => {
+                  setMessage(event.target.value);
+                  clearFeedback();
+                }}
+                placeholder="희망 상담 시간대나 궁금한 점을 자유롭게 입력해 주세요"
+                className="w-full rounded-md border border-outline-variant bg-surface px-4 py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20"
+              />
+            </div>
+
             <label className="rounded-md bg-surface-container-low border border-outline-variant px-4 py-3.5 flex items-center gap-gutter-sm cursor-pointer">
               <input
                 id="consult-consent"
@@ -306,7 +341,7 @@ export function ClosingCtaSection({
                 checked={consent}
                 onChange={(event) => {
                   setConsent(event.target.checked);
-                  if (feedback) setFeedback(null);
+                  clearFeedback();
                 }}
                 className="w-4 h-4 rounded-sm border-outline text-primary accent-primary focus:ring-primary shrink-0"
               />
@@ -320,35 +355,15 @@ export function ClosingCtaSection({
                 id="consult-feedback"
                 role="status"
                 aria-live="polite"
-                className="rounded-md bg-surface-container p-4 flex flex-col gap-gutter-sm text-primary"
+                className={`rounded-md p-4 text-primary ${
+                  feedback.isError
+                    ? 'bg-surface-container-low border border-accent'
+                    : 'bg-surface-container'
+                }`}
               >
                 <p id="consult-feedback-text" className="font-label text-label-md">
                   {feedback.message}
                 </p>
-                {feedback.showActions && (
-                  <div
-                    id="consult-fallback-actions"
-                    className="flex flex-wrap items-center gap-gutter-sm"
-                  >
-                    <a
-                      id="consult-mailto-link"
-                      href={mailtoHref}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center px-4 py-2 rounded-full bg-primary text-on-primary font-label text-label-md hover:opacity-90 transition-opacity duration-state-change"
-                    >
-                      메일 앱으로 직접 보내기
-                    </a>
-                    <button
-                      id="consult-copy-btn"
-                      type="button"
-                      onClick={handleCopySummary}
-                      className="inline-flex items-center justify-center px-4 py-2 rounded-full bg-surface text-primary border border-primary font-label text-label-md hover:bg-surface-container-low transition-colors duration-state-change cursor-pointer"
-                    >
-                      {copied ? '복사 완료!' : '신청 내용 복사하기'}
-                    </button>
-                  </div>
-                )}
               </div>
             )}
 
@@ -358,7 +373,9 @@ export function ClosingCtaSection({
               disabled={isSubmitting}
               className="w-full inline-flex items-center justify-center gap-gutter-sm px-6 py-4 rounded-full bg-primary text-on-primary hover:opacity-90 transition-opacity duration-state-change shadow-sm cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
             >
-              <span className="font-label text-label-lg">무료 상담 신청하기</span>
+              <span id="consult-submit-label" className="font-label text-label-lg">
+                {isSubmitting ? '전송 중...' : '무료 상담 신청하기'}
+              </span>
               <svg
                 aria-hidden="true"
                 className="w-5 h-5 shrink-0"

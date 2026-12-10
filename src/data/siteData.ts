@@ -117,7 +117,6 @@ export const CONTACT_INFO = {
   email: 'consult@globaltalk.example',
   emailHref:
     'mailto:consult@globaltalk.example?subject=%5BGLOBAL%20TALK%5D%20%EB%AC%B4%EB%A3%8C%20%EC%83%81%EB%8B%B4%20%EC%8B%A0%EC%B2%AD',
-  consultRecipientEmail: 'rornfl2012@gmail.com',
   address: '서울특별시 강남구 테헤란로 000 (예시)',
   weekdayHours: '07:00 — 22:00',
   saturdayHours: '09:00 — 18:00',

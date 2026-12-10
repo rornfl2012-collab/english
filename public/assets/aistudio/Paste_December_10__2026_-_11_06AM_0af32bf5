@@ -1,0 +1,1062 @@
+<!DOCTYPE html><html lang="ko"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GLOBAL TALK ENGLISH — 영어가 입에서 나오는 순간</title>
+  <meta name="description" content="신뢰감 있는 글로벌 감성의 성인 영어 회화 브랜드 GLOBAL TALK ENGLISH. 소그룹 실전 회화, 1:1 코칭, 온·오프라인 자유 병행 커리큘럼을 만나보세요.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#14213D',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D9E2FF',
+        'on-primary-container': '#0D1B36',
+        'secondary': '#DCEBFA',
+        'on-secondary': '#14213D',
+        'accent': '#FF6B4A',
+        'on-accent': '#14213D',
+        'accent-hover': '#E85A3A',
+        'surface': '#FFFFFF',
+        'surface-container-low': '#FAF6F0',
+        'surface-container': '#DCEBFA',
+        'surface-container-high': '#EDF0FF',
+        'on-surface': '#1F2937',
+        'on-surface-variant': '#4B5563',
+        'outline': '#C8C6C9',
+        'outline-variant': '#E2E2EA',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-desktop': '96px',
+        'section-mobile': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Noto Sans KR"', 'sans-serif'],
+        'title': ['"Noto Sans KR"', 'sans-serif'],
+        'body': ['"Noto Sans KR"', 'sans-serif'],
+        'label': ['"Noto Sans KR"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'disclosure': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'disclosure': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'disclosure': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&amp;family=Poppins:wght@600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    details summary::-webkit-details-marker { display: none; }
+    .reveal-section {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 300ms cubic-bezier(0.2, 0, 0, 1), transform 300ms cubic-bezier(0.2, 0, 0, 1);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-section { transition: none !important; }
+    }
+  </style>
+</head>
+<body class="min-h-[1024px] bg-surface text-on-surface font-body antialiased selection:bg-secondary selection:text-primary pb-20 lg:pb-0" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- 최상단 프로모션 띠 -->
+  <div id="promo-banner" class="bg-primary text-on-primary border-b border-on-primary/10">
+    <div class="max-w-[1200px] mx-auto px-4 md:px-6 py-2.5 flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm flex-wrap">
+        <span data-design-text-token="label-sm" class="font-display text-label-sm px-2 py-0.5 rounded-full bg-accent text-on-accent">NEW YEAR</span>
+        <p data-design-text-token="label-md" class="font-label text-label-md text-on-primary">
+          2026 신년 맞이 무료 1:1 레벨 진단 및 첫 달 수강 혜택 안내
+        </p>
+        <a href="#courses" data-design-text-token="label-md" class="font-label text-label-md underline underline-offset-4 text-secondary hover:text-on-primary transition-colors duration-state-change">
+          코스 보기
+        </a>
+      </div>
+      <button id="promo-close" type="button" aria-label="프로모션 배너 닫기" class="p-1 rounded-full text-on-primary/80 hover:text-on-primary hover:bg-on-primary/10 transition-colors duration-state-change shrink-0">
+        <svg aria-hidden="true" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- 공통 헤더 (PC & 모바일) -->
+  <header id="site-header" class="sticky top-0 z-40 bg-surface/95 border-b border-outline-variant transition-colors duration-state-change">
+    <div class="max-w-[1200px] mx-auto px-4 md:px-6 h-20 flex items-center justify-between gap-gutter-lg">
+      <!-- 좌측 로고 -->
+      <a href="#top" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-md">
+        <span class="w-9 h-9 rounded-md bg-primary text-on-primary inline-flex items-center justify-center">
+          <svg aria-hidden="true" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.42-3.113 1.157-4.418"></path>
+          </svg>
+        </span>
+        <div class="flex flex-col leading-none">
+          <span data-design-text-token="title-md" class="font-display text-title-md tracking-tight text-primary">GLOBAL TALK</span>
+          <span data-design-text-token="label-sm" class="font-display text-label-sm text-on-surface-variant tracking-widest">ENGLISH</span>
+        </div>
+      </a>
+
+      <!-- 중앙 6개 메뉴 (드롭다운 없음) -->
+      <nav aria-label="주 메뉴" class="hidden lg:flex items-center gap-gutter-xl">
+        <a href="#top" data-design-text-token="label-lg" class="font-display text-label-lg text-primary border-b-2 border-accent pb-1">HOME</a>
+        <a href="#why-globaltalk" data-design-text-token="label-lg" class="font-display text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">ABOUT</a>
+        <a href="#method" data-design-text-token="label-lg" class="font-display text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">PROGRAM</a>
+        <a href="#courses" data-design-text-token="label-lg" class="font-display text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">COURSE</a>
+        <a href="#reviews" data-design-text-token="label-lg" class="font-display text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">REVIEW</a>
+        <a href="#contact-cta" data-design-text-token="label-lg" class="font-display text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">CONTACT</a>
+      </nav>
+
+      <!-- 우측 액션 (PC) -->
+      <div class="hidden lg:flex items-center gap-gutter-sm shrink-0">
+        <!-- COMPONENT: button-with-icon -->
+        <a href="tel:02-0000-0000" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-5 py-3 rounded-full bg-surface text-primary border border-primary hover:bg-surface-container transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+          <svg aria-hidden="true" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"></path>
+          </svg>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums">02-0000-0000</span>
+        </a>
+
+        <!-- COMPONENT: button-primary -->
+        <a href="#contact-cta" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-full bg-accent text-on-accent hover:bg-accent-hover transition-colors duration-state-change ease-state-change shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">무료 상담</span>
+        </a>
+      </div>
+
+      <!-- 모바일 우측 아이콘 -->
+      <div class="flex lg:hidden items-center gap-gutter-sm">
+        <a href="tel:02-0000-0000" aria-label="전화 상담 연결" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-primary text-primary hover:bg-surface-container transition-colors duration-state-change">
+          <svg aria-hidden="true" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"></path>
+          </svg>
+        </a>
+        <button id="mobile-menu-open" type="button" aria-label="전체 메뉴 열기" aria-expanded="false" class="inline-flex items-center justify-center w-10 h-10 rounded-md text-primary hover:bg-surface-container transition-colors duration-state-change">
+          <svg aria-hidden="true" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 모바일 풀스크린 오버레이 메뉴 -->
+  <div id="mobile-menu-overlay" class="fixed inset-0 z-50 bg-primary text-on-primary hidden flex-col justify-between p-6" role="dialog" aria-modal="true" aria-label="모바일 내비게이션">
+    <div class="flex items-center justify-between">
+      <span class="font-display text-title-lg font-bold">GLOBAL TALK ENGLISH</span>
+      <button id="mobile-menu-close" type="button" aria-label="메뉴 닫기" class="p-2 rounded-full hover:bg-on-primary/10">
+        <svg aria-hidden="true" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+        </svg>
+      </button>
+    </div>
+    <nav class="flex flex-col gap-gutter-lg my-auto">
+      <a href="#top" class="mobile-nav-link font-display text-headline-md text-accent">HOME</a>
+      <a href="#why-globaltalk" class="mobile-nav-link font-display text-headline-md hover:text-secondary">ABOUT</a>
+      <a href="#method" class="mobile-nav-link font-display text-headline-md hover:text-secondary">PROGRAM</a>
+      <a href="#courses" class="mobile-nav-link font-display text-headline-md hover:text-secondary">COURSE</a>
+      <a href="#reviews" class="mobile-nav-link font-display text-headline-md hover:text-secondary">REVIEW</a>
+      <a href="#contact-cta" class="mobile-nav-link font-display text-headline-md hover:text-secondary">CONTACT</a>
+    </nav>
+    <div class="grid grid-cols-2 gap-gutter-md pt-6 border-t border-on-primary/15">
+      <a href="tel:02-0000-0000" class="inline-flex items-center justify-center py-3 rounded-full border border-on-primary text-on-primary font-label text-label-lg">전화 상담</a>
+      <a href="#contact-cta" class="mobile-nav-link inline-flex items-center justify-center py-3 rounded-full bg-accent text-on-accent font-label text-label-lg">무료 상담</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- 1. 히어로 섹션 (Pure White) -->
+    <section class="bg-surface py-section-mobile lg:py-section-desktop">
+      <div class="max-w-[1200px] mx-auto px-4 md:px-6 grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl">
+        <!-- 좌측 텍스트 (모바일에서는 하단) -->
+        <div class="lg:col-span-6 order-2 lg:order-1 flex flex-col items-start gap-gutter-lg">
+          <!-- COMPONENT: badge-status -->
+          <a href="#reviews" data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-sm px-4 py-1.5 rounded-full bg-surface-container text-on-secondary hover:opacity-90 transition-opacity duration-state-change">
+            <svg aria-hidden="true" class="w-4 h-4 text-primary" fill="currentColor" viewBox="0 0 20 20">
+              <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+            </svg>
+            <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">매우 만족 4.9 / 5.0 · 수강 후기 127개 기준</span>
+          </a>
+
+          <div class="flex flex-col gap-gutter-md">
+            <p data-design-text-token="label-lg" class="font-display text-label-lg tracking-wider text-on-surface-variant uppercase">
+              SPEAK WITH CONFIDENCE
+            </p>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary text-balance">
+              영어가 입에서<br class="hidden sm:inline"> 자연스럽게 나오는 순간
+            </h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+              외우는 영어가 아닌, 매일 말로 써보는 실전 훈련. 소그룹 원어민 회화와 전담 1:1 코칭으로 첫 달부터 달라지는 발화량을 경험하세요.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-2">
+            <!-- COMPONENT: button-primary -->
+            <a href="#contact-cta" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-full bg-accent text-on-accent hover:bg-accent-hover transition-colors duration-state-change ease-state-change shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">무료 상담 신청</span>
+            </a>
+
+            <!-- COMPONENT: button-secondary -->
+            <a href="#courses" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-full bg-surface text-primary border border-primary hover:bg-surface-container transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">코스 보기</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 우측 큰 인물 컷 + 말풍선 SVG -->
+        <div class="lg:col-span-6 order-1 lg:order-2 relative">
+          <div class="rounded-xl overflow-hidden bg-surface-container-low border border-outline-variant shadow-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBtgwOeuoU2rtZrJdbHy-4oez4vtw3F88hEBvfUpDJxZyJHdNqNgSRLI5Bgl5Ghqqjs2nHK9phJtPiWi7n85qbQ2IkUerKG06TlGmcVP32kkMKgsnv8caVWBwGJHZGrvSIHkfrS3e0t5Fe8Vv7Wet8J2FI7mzfZ8f4cTegk7o7K9QGeOIQ3Edct5kwxENfIWrcCB-v_GOV7JpE1vuhNygC8mMbOnT2CNQ4BTajpN9EpidmnfEtozeGb7hySUUN8cSc" alt="GLOBAL TALK ENGLISH 라운지에서 영어로 대화하며 미소 짓는 수강생" class="w-full h-auto aspect-[4/3] object-cover">
+          </div>
+          <!-- 말풍선 SVG 카드 -->
+          <div class="hidden sm:flex items-center gap-gutter-md bg-surface border border-outline-variant rounded-lg p-4 shadow-md max-w-xs absolute -bottom-6 -left-4">
+            <span class="w-10 h-10 rounded-full bg-surface-container text-primary inline-flex items-center justify-center shrink-0">
+              <svg aria-hidden="true" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z"></path>
+              </svg>
+            </span>
+            <div class="flex flex-col">
+              <span data-design-text-token="label-md" class="font-display text-label-md text-primary font-semibold">&#34;I finally enjoy speaking!&#34;</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">50분 100% 영어 몰입 수업</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 숫자 띠 (Deep Navy) -->
+    <section class="bg-primary text-on-primary py-12 lg:py-16">
+      <div class="max-w-[1200px] mx-auto px-4 md:px-6">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-lg text-center">
+          <div class="flex flex-col items-center gap-gutter-xs">
+            <span data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-on-primary tabular-nums count-up" data-target="12400" data-suffix="+">12,400+</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-secondary">누적 수강생 수 (예시)</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs">
+            <span data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-on-primary tabular-nums count-up" data-target="14" data-suffix="년">14년</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-secondary">성인 회화 커리큘럼 운영</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs">
+            <span data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-accent tabular-nums">97.2%</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-secondary">수업 만족도 및 재등록률</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs">
+            <span data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-on-primary tabular-nums count-up" data-target="6" data-suffix="개">6개</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-secondary">수도권 직영 러닝 센터</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 왜 GLOBAL TALK인가 (Pure White) -->
+    <section id="why-globaltalk" class="reveal-section bg-surface py-section-mobile lg:py-section-desktop">
+      <div class="max-w-[1200px] mx-auto px-4 md:px-6 flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-display text-label-md text-on-surface-variant tracking-wider uppercase">WHY GLOBAL TALK</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-primary text-balance">
+              말문이 트일 수밖에 없는 6가지 학습 환경
+            </h2>
+          </div>
+          <a href="#method" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-full bg-surface text-primary border border-primary hover:bg-surface-container transition-colors duration-state-change shrink-0 self-start md:self-auto">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">프로그램 자세히</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- 카드 1 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-surface border border-outline-variant p-6 shadow-sm flex flex-col gap-gutter-md">
+            <span class="w-11 h-11 rounded-md bg-surface-container text-primary inline-flex items-center justify-center">
+              <svg aria-hidden="true" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z"></path>
+              </svg>
+            </span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">최대 4인 소그룹 발화</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              동일 레벨 수강생 최대 4명으로 구성되어 50분 내내 충분한 말하기 기회를 확보합니다.
+            </p>
+          </article>
+
+          <!-- 카드 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-surface border border-outline-variant p-6 shadow-sm flex flex-col gap-gutter-md">
+            <span class="w-11 h-11 rounded-md bg-surface-container text-primary inline-flex items-center justify-center">
+              <svg aria-hidden="true" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 01-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0115 18.257V17.25m6-12V15a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 15V5.25m18 0A2.25 2.25 0 0018.75 3H5.25A2.25 2.25 0 003 5.25m18 0V12a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 12V5.25"></path>
+              </svg>
+            </span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">온·오프라인 자유 병행</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              바쁜 날에는 집이나 사무실에서 실시간 화상으로, 여유 있는 날에는 센터에서 대면 수업에 참여합니다.
+            </p>
+          </article>
+
+          <!-- 카드 3 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-surface border border-outline-variant p-6 shadow-sm flex flex-col gap-gutter-md">
+            <span class="w-11 h-11 rounded-md bg-surface-container text-primary inline-flex items-center justify-center">
+              <svg aria-hidden="true" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+            </span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">유연한 시간표 예약</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              평일 오전 7시부터 밤 10시까지 내 스케줄에 맞춰 원하는 요일과 시간대에 수업을 예약할 수 있습니다.
+            </p>
+          </article>
+
+          <!-- 카드 4 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-surface border border-outline-variant p-6 shadow-sm flex flex-col gap-gutter-md">
+            <span class="w-11 h-11 rounded-md bg-surface-container text-primary inline-flex items-center justify-center">
+              <svg aria-hidden="true" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.627 48.627 0 0112 20.904a48.627 48.627 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.902 59.902 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.697 50.697 0 0112 13.489a50.702 50.702 0 017.74-3.342"></path>
+              </svg>
+            </span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">전담 1:1 학습 코칭</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              학습 매니저가 매주 발화 녹음과 과제를 점검하며 개인별 취약 표현을 밀착 교정합니다.
+            </p>
+          </article>
+
+          <!-- 카드 5 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-surface border border-outline-variant p-6 shadow-sm flex flex-col gap-gutter-md">
+            <span class="w-11 h-11 rounded-md bg-surface-container text-primary inline-flex items-center justify-center">
+              <svg aria-hidden="true" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"></path>
+              </svg>
+            </span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">사전 예습 디지털 콘텐츠</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              수업 전 15분 핵심 표현과 발음 예습을 마치고 입장해 수업 시간의 몰입도를 극대화합니다.
+            </p>
+          </article>
+
+          <!-- 카드 6 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-surface border border-outline-variant p-6 shadow-sm flex flex-col gap-gutter-md">
+            <span class="w-11 h-11 rounded-md bg-surface-container text-primary inline-flex items-center justify-center">
+              <svg aria-hidden="true" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z"></path>
+              </svg>
+            </span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">검증된 원어민·이중언어 강사진</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              체계적인 티칭 트레이닝을 수료한 강사진이 틀려도 주눅 들지 않는 안전한 대화 분위기를 만듭니다.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 학습 방식 미리보기 4단계 (Sky Blue) -->
+    <section id="method" class="reveal-section bg-surface-container py-section-mobile lg:py-section-desktop">
+      <div class="max-w-[1200px] mx-auto px-4 md:px-6 flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-display text-label-md text-on-secondary tracking-wider uppercase">LEARNING METHOD</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-primary text-balance">
+              예습부터 실전까지 4단계 순환 학습
+            </h2>
+          </div>
+          <a href="#contact-cta" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-2.5 rounded-full bg-primary text-on-primary hover:opacity-90 transition-opacity duration-state-change shrink-0 self-start md:self-auto">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">프로그램 보기</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <div class="rounded-lg bg-surface p-6 shadow-sm flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-md" class="font-display text-label-md text-primary bg-surface-container px-3 py-1 rounded-full self-start tabular-nums">STEP 01</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">1:1 레벨 진단</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              어휘·발음·문장 구성력을 정밀 측정해 나에게 딱 맞는 시작 단계를 배정받습니다.
+            </p>
+          </div>
+          <div class="rounded-lg bg-surface p-6 shadow-sm flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-md" class="font-display text-label-md text-primary bg-surface-container px-3 py-1 rounded-full self-start tabular-nums">STEP 02</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">15분 사전 예습</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              모바일과 PC로 핵심 상황 표현을 미리 듣고 따라 말하며 수업 준비를 마칩니다.
+            </p>
+          </div>
+          <div class="rounded-lg bg-surface p-6 shadow-sm flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-md" class="font-display text-label-md text-primary bg-surface-container px-3 py-1 rounded-full self-start tabular-nums">STEP 03</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">50분 소그룹 수업</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              원어민 강사와 함께 예습한 표현을 실제 롤플레이와 토론에 바로 적용합니다.
+            </p>
+          </div>
+          <div class="rounded-lg bg-surface p-6 shadow-sm flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-md" class="font-display text-label-md text-on-accent bg-accent px-3 py-1 rounded-full self-start tabular-nums">STEP 04</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">1:1 피드백 코칭</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              전담 코치가 30분 1:1 세션으로 교정 노트를 전달하고 다음 목표를 설계합니다.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 대표 코스 3개 요약 (Pure White) -->
+    <section id="courses" class="reveal-section bg-surface py-section-mobile lg:py-section-desktop">
+      <div class="max-w-[1200px] mx-auto px-4 md:px-6 flex flex-col gap-gutter-xl">
+        <div class="text-center max-w-2xl mx-auto flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-display text-label-md text-on-surface-variant tracking-wider uppercase">POPULAR COURSES</span>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-primary text-balance">
+            목표와 일정에 맞는 대표 코스
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+            수강료와 세부 일정은 무료 레벨 진단 후 개인 목표에 맞춰 가장 합리적인 플랜으로 안내해 드립니다.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- 코스 1: Basic -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCX0XA27FPw7h6t7egY4o2Rm5fBPIiG69X_uWreasnfl0-2ftj3zTVelsNuyaXv15c18O4L0xqKD5KNjyeTxpihIrFD6U7QGoGjMzVsFghIy6BlYvJErxSZwJRy9CXGxcWMIDzOyFX-Tecz6vAcfIgVtZeJQSFCNkiHNtjj5lDN7JlFmE8O0wFjWcbya8e2aRIZVZa7jIyJmU97HH_zNjIwyxH0ZT8m6FsbzZcgkkLVAZYW3vce" alt="Basic 회화 입문 수업 모습" class="w-full aspect-video object-cover">
+            <div class="p-6 flex flex-col gap-gutter-md flex-1">
+              <header class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-display text-label-sm text-on-surface-variant">BASIC</span>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary">기초 회화 스타터</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">영어 울렁증을 깨고 일상 문장을 만드는 첫 걸음</p>
+              </header>
+              <ul class="flex flex-col gap-gutter-sm flex-1 text-body-md text-on-surface">
+                <li class="flex items-center gap-gutter-sm">
+                  <svg aria-hidden="true" class="w-4 h-4 text-success shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"></path></svg>
+                  <span>주 2회 소그룹 회화 (50분)</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <svg aria-hidden="true" class="w-4 h-4 text-success shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"></path></svg>
+                  <span>모바일 예습 콘텐츠 무제한</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <svg aria-hidden="true" class="w-4 h-4 text-success shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"></path></svg>
+                  <span>월 2회 전담 코치 학습 점검</span>
+                </li>
+              </ul>
+              <footer class="pt-4 border-t border-outline-variant">
+                <a href="#contact-cta" data-select-course="기초 회화 스타터 (Basic)" class="w-full inline-flex items-center justify-center px-6 py-3 rounded-full bg-surface text-primary border border-primary hover:bg-surface-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">상담받기</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- 코스 2: Standard (BEST CHOICE) -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-lg bg-surface border-2 border-primary overflow-hidden shadow-md flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC80BVU3RaAWTRyZvwXE2u1DEAImmsOCX7Oxli--3CzJuakG3mkglNTxGx8JnqRkvGRCztZ7vfBwPzwSbL2cmsXo5YLOqYyCeNN4Ifx6uo1bX-WPbHxNkE01nxg78aRy1DJOeFxRYULX1xwh-_LWP_r6ws9aIzTn0Y3Ob6p2wZF0gjyAxp37y8XULfAhs8pX_uWwsqnO9-j3j8Ju1KHBS43gLyLgbgXceH7k7aaMG6qG_JR0nW_QUIOGA" alt="Standard 인텐시브 소그룹 회화 모습" class="w-full aspect-video object-cover">
+            <div class="p-6 flex flex-col gap-gutter-md flex-1">
+              <header class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-display text-label-sm px-3 py-0.5 rounded-full bg-accent text-on-accent self-start">BEST CHOICE</span>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary">Standard 인텐시브</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">직장인·대학생을 위한 주 3회 균형 커리큘럼</p>
+              </header>
+              <ul class="flex flex-col gap-gutter-sm flex-1 text-body-md text-on-surface">
+                <li class="flex items-center gap-gutter-sm">
+                  <svg aria-hidden="true" class="w-4 h-4 text-success shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"></path></svg>
+                  <span>주 3회 소그룹 + 토론 클럽 (50분)</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <svg aria-hidden="true" class="w-4 h-4 text-success shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"></path></svg>
+                  <span>주 1회 1:1 발음·문장 코칭 (30분)</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <svg aria-hidden="true" class="w-4 h-4 text-success shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"></path></svg>
+                  <span>온·오프라인 자유 교차 수강</span>
+                </li>
+              </ul>
+              <footer class="pt-4 border-t border-outline-variant">
+                <a href="#contact-cta" data-select-course="Standard 인텐시브 (추천)" class="w-full inline-flex items-center justify-center px-6 py-3 rounded-full bg-accent text-on-accent hover:bg-accent-hover transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">상담받기</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- 코스 3: Premium -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBios6L9HtXphFdtsGmYwdG7Xt-yAy1cWA-_PnXfgcuEP1xT-khzE0VSTQV4iHvFLNoNqLeaZQgyqyHE8Shex6pnvG8M-18NMUTeKiWnat_0MVDcFTjPuMUTVlzP6ZR9Jr4KKbNFYPWd7g6V1E_LHyHASVlnxWxNi0EuBxcX5rX96f-EaFOqT5xxbJ4hUBvz5jUl-2qnlNLmTqp-vvI3Jy7nBEdr6y31nQi8se1ozQY4-GHEQiSc9k" alt="Premium 1:1 비즈니스 집중 코칭 모습" class="w-full aspect-video object-cover">
+            <div class="p-6 flex flex-col gap-gutter-md flex-1">
+              <header class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-display text-label-sm text-on-surface-variant">PREMIUM</span>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary">1:1 비즈니스 마스터</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">해외 미팅·프레젠테이션·영어 면접 집중 대비</p>
+              </header>
+              <ul class="flex flex-col gap-gutter-sm flex-1 text-body-md text-on-surface">
+                <li class="flex items-center gap-gutter-sm">
+                  <svg aria-hidden="true" class="w-4 h-4 text-success shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"></path></svg>
+                  <span>전담 원어민 1:1 집중 세션</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <svg aria-hidden="true" class="w-4 h-4 text-success shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"></path></svg>
+                  <span>실무 이메일·발표 스크립트 첨삭</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <svg aria-hidden="true" class="w-4 h-4 text-success shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"></path></svg>
+                  <span>문화 클럽 및 소그룹 무제한</span>
+                </li>
+              </ul>
+              <footer class="pt-4 border-t border-outline-variant">
+                <a href="#contact-cta" data-select-course="1:1 비즈니스 마스터 (Premium)" class="w-full inline-flex items-center justify-center px-6 py-3 rounded-full bg-surface text-primary border border-primary hover:bg-surface-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">상담받기</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. 수강 후기 하이라이트 (Warm Ivory) -->
+    <section id="reviews" class="reveal-section bg-surface-container-low py-section-mobile lg:py-section-desktop">
+      <div class="max-w-[1200px] mx-auto px-4 md:px-6 flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-display text-label-md text-on-surface-variant tracking-wider uppercase">REAL STORIES</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-primary text-balance">
+              결과로 증명하는 수강생 변화
+            </h2>
+          </div>
+          <a href="#contact-cta" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-full bg-surface text-primary border border-primary hover:bg-surface-container transition-colors duration-state-change shrink-0 self-start md:self-auto">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">후기 전체 보기</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-surface border border-outline-variant p-6 shadow-sm flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary text-balance">
+                &#34;해외 화상 회의에서 먼저 발언해요&#34;
+              </h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                단어만 나열하던 수준이었는데, 매주 소그룹 토론과 코칭을 거치며 6개월 만에 영어로 주간 리포트를 직접 발표하고 있습니다.
+              </p>
+            </div>
+            <div class="flex items-center gap-gutter-md pt-4 border-t border-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCO1d3-ea2tmm8wJ5jBTtE6QWUVRJafTOLKFrH69SaQ8rj-nSQtUuaK8QKPMb9TsiDiCmBDsAvbnWYaIPe6dXMzfId38YwGcTzWOGvCroUwLPiZDoUZn5BnYpZQrodzu9f1HJNc7LzR7eZ_7ZPFTZFvP04qaywkxa-0udGyUnNaEdj-I5_Ruh6PgcmZwSKgpjGTuMAMgofCV5ANo1W7WAnwlJFgtdvWanQWlToJi6APHZwIpWXsG6hyVGY" alt="김지현 수강생 아바타" class="w-12 h-12 rounded-full object-cover border border-outline-variant shrink-0">
+              <div class="flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-primary">김지현</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">IT 프로덕트 매니저 · 8개월 수강</span>
+              </div>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-surface border border-outline-variant p-6 shadow-sm flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary text-balance">
+                &#34;두 달 만에 영어 면접 자신감 상승&#34;
+              </h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                틀릴까 봐 입을 못 떼던 습관이 가장 컸는데, 강사님이 편안한 분위기를 만들어주셔서 영어로 생각하는 속도가 확실히 빨라졌어요.
+              </p>
+            </div>
+            <div class="flex items-center gap-gutter-md pt-4 border-t border-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDwYLgYm5yKm_ioK88zeIojo5lJhSunwGNcP99NlGR0Uwn-k9e43zmF1C4TxzpZxt2qzu1h1O1_qNe6-wOXE1RMk9KkQtgh8e4dfEZPMistJnv3DA7r9aafpjbN4zVG2MnRiivn-K0QdQi3yRggcQV-M9h7z6YX9n3YBa9cxwy1XwdvnttYJztqk1B20yUVivxWna8iQ-N5aRhNGZvvoBvlKzbBmbpk-AWWIdI5UWqsR3eU-RRyYCKvOhOp" alt="박민준 수강생 아바타" class="w-12 h-12 rounded-full object-cover border border-outline-variant shrink-0">
+              <div class="flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-primary">박민준</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">대학생 · 4개월 수강</span>
+              </div>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-surface border border-outline-variant p-6 shadow-sm flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary text-balance">
+                &#34;야근해도 온라인 전환으로 완주했어요&#34;
+              </h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                평일엔 화상으로, 주말엔 센터에서 대면 수업으로 이어가니 중간에 포기하지 않고 1년 넘게 꾸준히 영어를 쓰고 있습니다.
+              </p>
+            </div>
+            <div class="flex items-center gap-gutter-md pt-4 border-t border-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC4EPvCxHHnv3HneSaIjgUSTC0-QgAqd5lS67wSCaj_drw56yoSNgwp2e9jZbQxLHOgxK0N5ACwrm93WcRKOXYaZc7BBAoGw1gukLuHguqRrcHujAAgde5oFiDxgJFsEJmyxbuFSxt24m5xUGkNsKmRTS6djh_BS0ZLYIrzzq0-lMDco9fLrxQ_fVaRlqetX1w5G1bwvk6mLkFHEdksV6p09sQGb6g_G428W9QCkBWnjpX4od3XmSgqiGQ5" alt="이도현 수강생 아바타" class="w-12 h-12 rounded-full object-cover border border-outline-variant shrink-0">
+              <div class="flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-primary">이도현</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">마케팅 팀장 · 12개월 수강</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ 미리보기 4개 (Pure White) -->
+    <section id="faq" class="reveal-section bg-surface py-section-mobile lg:py-section-desktop">
+      <div class="max-w-[1200px] mx-auto px-4 md:px-6 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+        <div class="lg:col-span-4 flex flex-col items-start gap-gutter-md">
+          <span data-design-text-token="label-md" class="font-display text-label-md text-on-surface-variant tracking-wider uppercase">FAQ</span>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-primary text-balance">
+            자주 묻는 질문
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+            수업 방식이나 레벨 배정, 일정 변경에 대해 궁금한 점이 있다면 언제든 전화 또는 이메일로 편하게 문의해 주세요.
+          </p>
+          <a href="#contact-cta" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-full bg-surface text-primary border border-primary hover:bg-surface-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">더 많은 질문</span>
+          </a>
+        </div>
+
+        <div class="lg:col-span-8">
+          <!-- COMPONENT: accordion-group -->
+          <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col gap-gutter-sm">
+            <details name="faq-preview" class="group rounded-lg bg-surface border border-outline-variant overflow-hidden" open>
+              <summary class="flex items-center justify-between gap-gutter-md p-5 cursor-pointer list-none hover:bg-surface-container-low transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-primary">영어를 거의 못해도 수업을 따라갈 수 있나요?</span>
+                <svg aria-hidden="true" class="w-5 h-5 text-primary shrink-0 transition-transform duration-disclosure ease-disclosure group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"></path>
+                </svg>
+              </summary>
+              <div class="px-5 pb-5 pt-2 border-t border-outline-variant bg-surface">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  네. 입학 전 1:1 무료 레벨 진단을 통해 현재 말하기 실력을 정확히 파악하고, 같은 수준의 소그룹 클래스로 배정되므로 부담 없이 시작하실 수 있습니다.
+                </p>
+              </div>
+            </details>
+
+            <details name="faq-preview" class="group rounded-lg bg-surface border border-outline-variant overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md p-5 cursor-pointer list-none hover:bg-surface-container-low transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-primary">수업 시간은 매주 고정해야 하나요?</span>
+                <svg aria-hidden="true" class="w-5 h-5 text-primary shrink-0 transition-transform duration-disclosure ease-disclosure group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"></path>
+                </svg>
+              </summary>
+              <div class="px-5 pb-5 pt-2 border-t border-outline-variant bg-surface">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  아닙니다. 평일 오전 7시부터 오후 10시, 주말 오전까지 열리는 다양한 시간대 중에서 매주 원하는 일정을 자유롭게 예약·변경할 수 있습니다.
+                </p>
+              </div>
+            </details>
+
+            <details name="faq-preview" class="group rounded-lg bg-surface border border-outline-variant overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md p-5 cursor-pointer list-none hover:bg-surface-container-low transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-primary">온라인과 오프라인 수업을 섞어서 들을 수 있나요?</span>
+                <svg aria-hidden="true" class="w-5 h-5 text-primary shrink-0 transition-transform duration-disclosure ease-disclosure group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"></path>
+                </svg>
+              </summary>
+              <div class="px-5 pb-5 pt-2 border-t border-outline-variant bg-surface">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  가능합니다. 출근일이나 외근 일정에 따라 센터 오프라인 수업과 실시간 화상 수업을 제한 없이 교차 선택하실 수 있습니다.
+                </p>
+              </div>
+            </details>
+
+            <details name="faq-preview" class="group rounded-lg bg-surface border border-outline-variant overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md p-5 cursor-pointer list-none hover:bg-surface-container-low transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-primary">수강료 안내는 어떻게 받을 수 있나요?</span>
+                <svg aria-hidden="true" class="w-5 h-5 text-primary shrink-0 transition-transform duration-disclosure ease-disclosure group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"></path>
+                </svg>
+              </summary>
+              <div class="px-5 pb-5 pt-2 border-t border-outline-variant bg-surface">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  전화(02-0000-0000) 또는 이메일 문의를 주시면 목표 기간과 주당 수업 횟수에 맞춘 상세 커리큘럼 및 비용 안내를 바로 받아보실 수 있습니다.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. 무료 상담 신청서 (코랄 그라디언트 / Accent 배경 + 신청서 카드) -->
+    <section id="contact-cta" class="bg-gradient-to-r from-accent to-accent-hover py-section-mobile lg:py-section-desktop">
+      <div class="max-w-[1200px] mx-auto px-4 md:px-6">
+        <div class="max-w-2xl mx-auto rounded-lg bg-surface border border-outline-variant shadow-lg p-6 md:p-10 text-on-surface">
+          <div class="flex flex-col gap-gutter-xs pb-5 border-b border-outline-variant">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-primary text-balance">
+              무료 상담 신청서
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              아래 항목을 입력해 주세요. 신청 완료 시 담당 컨설턴트가 확인 후 빠르게 연락드립니다.
+            </p>
+          </div>
+
+          <form id="consultation-form" class="pt-6 flex flex-col gap-gutter-md" novalidate>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="consult-name" data-design-text-token="label-md" class="font-label text-label-md text-primary">이름</label>
+                <input id="consult-name" name="name" type="text" required placeholder="성함을 입력해 주세요" class="w-full rounded-md border border-outline-variant bg-surface px-4 py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20">
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="consult-phone" data-design-text-token="label-md" class="font-label text-label-md text-primary">휴대전화번호</label>
+                <input id="consult-phone" name="phone" type="tel" required placeholder="010-0000-0000" class="w-full rounded-md border border-outline-variant bg-surface px-4 py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant tabular-nums focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20">
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="consult-email" data-design-text-token="label-md" class="font-label text-label-md text-primary">이메일</label>
+              <input id="consult-email" name="email" type="email" required placeholder="답변받으실 이메일 주소를 입력해 주세요" class="w-full rounded-md border border-outline-variant bg-surface px-4 py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20">
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="consult-level" data-design-text-token="label-md" class="font-label text-label-md text-primary">현재 영어 수준</label>
+                <select id="consult-level" name="level" required class="w-full rounded-md border border-outline-variant bg-surface px-4 py-3 font-body text-body-md text-on-surface focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20">
+                  <option value selected disabled>수준을 선택해 주세요</option>
+                  <option value="입문 (기초 단어·문장)">입문 (기초 단어·문장)</option>
+                  <option value="초급 (간단한 일상 회화)">초급 (간단한 일상 회화)</option>
+                  <option value="중급 (비즈니스·자유 토론)">중급 (비즈니스·자유 토론)</option>
+                  <option value="고급 (유창성·발표 교정)">고급 (유창성·발표 교정)</option>
+                </select>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="consult-course" data-design-text-token="label-md" class="font-label text-label-md text-primary">관심 코스</label>
+                <select id="consult-course" name="course" required class="w-full rounded-md border border-outline-variant bg-surface px-4 py-3 font-body text-body-md text-on-surface focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20">
+                  <option value selected disabled>코스를 선택해 주세요</option>
+                  <option value="기초 회화 스타터 (Basic)">기초 회화 스타터 (Basic)</option>
+                  <option value="Standard 인텐시브 (추천)">Standard 인텐시브 (추천)</option>
+                  <option value="1:1 비즈니스 마스터 (Premium)">1:1 비즈니스 마스터 (Premium)</option>
+                  <option value="1:1 무료 레벨 진단 먼저 받기">1:1 무료 레벨 진단 먼저 받기</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="consult-message" data-design-text-token="label-md" class="font-label text-label-md text-primary">상담 내용</label>
+              <textarea id="consult-message" name="message" rows="3" required placeholder="희망 상담 시간대나 궁금한 점을 자유롭게 입력해 주세요" class="w-full rounded-md border border-outline-variant bg-surface px-4 py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20"></textarea>
+            </div>
+
+            <label class="rounded-md bg-surface-container-low border border-outline-variant px-4 py-3.5 flex items-center gap-gutter-sm cursor-pointer">
+              <input id="consult-consent" name="consent" type="checkbox" required class="w-4 h-4 rounded-sm border-outline text-primary focus:ring-primary">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                상담 일정 안내를 위한 개인정보 수집 및 이용에 동의합니다.
+              </span>
+            </label>
+
+            <div id="consult-feedback" role="status" aria-live="polite" class="hidden rounded-md bg-surface-container p-4 text-primary">
+              <p id="consult-feedback-text" class="font-label text-label-md"></p>
+            </div>
+
+            <button id="consult-submit-btn" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-6 py-4 rounded-full bg-primary text-on-primary hover:opacity-90 transition-opacity duration-state-change shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 disabled:opacity-60 disabled:cursor-not-allowed">
+              <span id="consult-submit-label" data-design-text-token="label-lg" class="font-label text-label-lg">무료 상담 신청하기</span>
+              <svg aria-hidden="true" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"></path>
+              </svg>
+            </button>
+
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant text-center">
+              * 입력하신 정보는 무료 상담 및 레벨 진단 안내 목적으로만 안전하게 사용됩니다.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 공통 푸터 (Deep Navy) -->
+  <footer class="bg-primary text-on-primary pt-16 pb-24 lg:pb-12">
+    <div class="max-w-[1200px] mx-auto px-4 md:px-6 flex flex-col gap-gutter-xl">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+        <!-- 컬럼 1: 브랜드 -->
+        <div class="flex flex-col gap-gutter-md">
+          <span data-design-text-token="title-lg" class="font-display text-title-lg text-on-primary">GLOBAL TALK ENGLISH</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-secondary text-balance">
+            실전 회화 중심의 소그룹 수업과 전담 1:1 코칭으로 영어가 일상이 되는 경험을 만듭니다.
+          </p>
+        </div>
+
+        <!-- 컬럼 2: 메뉴 -->
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-primary">사이트맵</h3>
+          <ul class="flex flex-col gap-gutter-xs text-body-md text-secondary">
+            <li><a href="#top" class="hover:text-on-primary transition-colors">HOME</a></li>
+            <li><a href="#why-globaltalk" class="hover:text-on-primary transition-colors">ABOUT</a></li>
+            <li><a href="#method" class="hover:text-on-primary transition-colors">PROGRAM</a></li>
+            <li><a href="#courses" class="hover:text-on-primary transition-colors">COURSE</a></li>
+            <li><a href="#reviews" class="hover:text-on-primary transition-colors">REVIEW</a></li>
+            <li><a href="#contact-cta" class="hover:text-on-primary transition-colors">CONTACT</a></li>
+          </ul>
+        </div>
+
+        <!-- 컬럼 3: 연락처 -->
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-primary">상담 및 문의</h3>
+          <ul class="flex flex-col gap-gutter-xs text-body-md text-secondary">
+            <li class="tabular-nums">대표전화: 02-0000-0000</li>
+            <li>이메일: consult@globaltalk.example</li>
+            <li>센터 위치: 서울특별시 강남구 테헤란로 000 (예시)</li>
+          </ul>
+        </div>
+
+        <!-- 컬럼 4: 운영시간 -->
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-primary">운영 시간</h3>
+          <ul class="flex flex-col gap-gutter-xs text-body-md text-secondary tabular-nums">
+            <li>평일: 07:00 — 22:00</li>
+            <li>토요일: 09:00 — 18:00</li>
+            <li>일요일 · 공휴일 휴무</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 border-t border-on-primary/15 flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-md text-label-sm text-secondary">
+        <p data-design-text-token="label-sm" class="font-label text-label-sm">
+          ※ 본 페이지는 포트폴리오용 가상 브랜드(GLOBAL TALK ENGLISH)이며, 모든 수치·후기·센터 정보는 예시입니다.
+        </p>
+        <p data-design-text-token="label-sm" class="font-display text-label-sm">
+          © 2026 GLOBAL TALK ENGLISH. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 플로팅 CTA: PC 우하단 원형 전화 버튼 -->
+  <a href="tel:02-0000-0000" aria-label="전화 상담 연결" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="hidden lg:inline-flex fixed bottom-8 right-8 z-40 items-center justify-center w-14 h-14 rounded-full bg-accent text-on-accent hover:bg-accent-hover transition-colors duration-state-change shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+    <svg aria-hidden="true" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"></path>
+    </svg>
+  </a>
+
+  <!-- 플로팅 CTA: 모바일 하단 고정 바 -->
+  <div class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-surface border-t border-outline-variant grid grid-cols-2">
+    <a href="tel:02-0000-0000" class="py-3.5 inline-flex items-center justify-center gap-gutter-xs text-primary font-label text-label-lg border-r border-outline-variant">
+      <svg aria-hidden="true" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"></path>
+      </svg>
+      <span>전화 상담</span>
+    </a>
+    <a href="#contact-cta" class="py-3.5 inline-flex items-center justify-center gap-gutter-xs bg-accent text-on-accent font-label text-label-lg">
+      <svg aria-hidden="true" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"></path>
+      </svg>
+      <span>무료 상담 신청</span>
+    </a>
+  </div>
+
+  <script>
+    (function () {
+      // 프로모션 배너 닫기 (상태 저장 없음)
+      var promoBanner = document.getElementById('promo-banner');
+      var promoClose = document.getElementById('promo-close');
+      if (promoBanner && promoClose) {
+        promoClose.addEventListener('click', function () {
+          promoBanner.classList.add('hidden');
+        });
+      }
+
+      // 모바일 메뉴 오버레이
+      var openBtn = document.getElementById('mobile-menu-open');
+      var closeBtn = document.getElementById('mobile-menu-close');
+      var overlay = document.getElementById('mobile-menu-overlay');
+      var navLinks = document.querySelectorAll('.mobile-nav-link');
+
+      function setMenuOpen(isOpen) {
+        if (!overlay || !openBtn) return;
+        if (isOpen) {
+          overlay.classList.remove('hidden');
+          overlay.classList.add('flex');
+          openBtn.setAttribute('aria-expanded', 'true');
+          document.body.style.overflow = 'hidden';
+        } else {
+          overlay.classList.add('hidden');
+          overlay.classList.remove('flex');
+          openBtn.setAttribute('aria-expanded', 'false');
+          document.body.style.overflow = '';
+        }
+      }
+
+      if (openBtn) openBtn.addEventListener('click', function () { setMenuOpen(true); });
+      if (closeBtn) closeBtn.addEventListener('click', function () { setMenuOpen(false); });
+      navLinks.forEach(function (link) {
+        link.addEventListener('click', function () { setMenuOpen(false); });
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') setMenuOpen(false);
+      });
+
+      // 숫자 카운트업 (prefers-reduced-motion 존중)
+      var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!reducedMotion && 'IntersectionObserver' in window) {
+        var counters = document.querySelectorAll('.count-up');
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            var el = entry.target;
+            var target = parseInt(el.getAttribute('data-target') || '0', 10);
+            var suffix = el.getAttribute('data-suffix') || '';
+            var start = 0;
+            var duration = 700;
+            var startTime = performance.now();
+            function tick(now) {
+              var progress = Math.min((now - startTime) / duration, 1);
+              var val = Math.floor(progress * (target - start) + start);
+              el.textContent = val.toLocaleString('ko-KR') + suffix;
+              if (progress < 1) requestAnimationFrame(tick);
+            }
+            requestAnimationFrame(tick);
+            observer.unobserve(el);
+          });
+        }, { threshold: 0.4 });
+        counters.forEach(function (c) { observer.observe(c); });
+      }
+
+      // 코스 카드 상담받기 클릭 시 관심 코스 자동 선택
+      var courseSelectEl = document.getElementById('consult-course');
+      var nameInputEl = document.getElementById('consult-name');
+      document.querySelectorAll('[data-select-course]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var chosen = btn.getAttribute('data-select-course');
+          if (courseSelectEl && chosen) {
+            courseSelectEl.value = chosen;
+          }
+          if (nameInputEl) {
+            setTimeout(function () { nameInputEl.focus({ preventScroll: true }); }, 200);
+          }
+        });
+      });
+
+      // 무료 상담 신청서 이메일 전송 (Web3Forms API)
+      // ※ 실제 메일 발송을 위해 아래 ACCESS_KEY에 https://web3forms.com 에서 발급받은 공개용 Access Key를 입력해야 합니다.
+      var WEB3FORMS_ACCESS_KEY = 'YOUR_WEB3FORMS_ACCESS_KEY';
+      var consultForm = document.getElementById('consultation-form');
+      var consultFeedback = document.getElementById('consult-feedback');
+      var consultFeedbackText = document.getElementById('consult-feedback-text');
+      var consultSubmitBtn = document.getElementById('consult-submit-btn');
+      var consultSubmitLabel = document.getElementById('consult-submit-label');
+      var isSubmitting = false;
+
+      function showFeedback(message, isError) {
+        if (!consultFeedback || !consultFeedbackText) return;
+        consultFeedbackText.textContent = message;
+        consultFeedback.classList.remove('hidden', 'bg-surface-container', 'bg-surface-container-low', 'text-primary', 'border', 'border-accent');
+        if (isError) {
+          consultFeedback.classList.add('bg-surface-container-low', 'text-primary', 'border', 'border-accent');
+        } else {
+          consultFeedback.classList.add('bg-surface-container', 'text-primary');
+        }
+      }
+
+      if (consultForm) {
+        consultForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          if (isSubmitting) return;
+
+          var name = (document.getElementById('consult-name').value || '').trim();
+          var phone = (document.getElementById('consult-phone').value || '').trim();
+          var email = (document.getElementById('consult-email').value || '').trim();
+          var level = document.getElementById('consult-level').value || '';
+          var course = document.getElementById('consult-course').value || '';
+          var message = (document.getElementById('consult-message').value || '').trim();
+          var consent = document.getElementById('consult-consent').checked;
+
+          if (!name || !phone || !email || !level || !course || !message) {
+            showFeedback('이름, 휴대전화번호, 이메일, 현재 영어 수준, 관심 코스, 상담 내용을 모두 입력·선택해 주세요.', true);
+            return;
+          }
+
+          var emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (!emailPattern.test(email)) {
+            showFeedback('올바른 이메일 주소 형식을 입력해 주세요.', true);
+            return;
+          }
+
+          var phoneDigits = phone.replace(/[^0-9]/g, '');
+          if (phoneDigits.length < 9) {
+            showFeedback('올바른 휴대전화번호를 입력해 주세요.', true);
+            return;
+          }
+
+          if (!consent) {
+            showFeedback('개인정보 수집 및 이용 동의에 체크해 주세요.', true);
+            return;
+          }
+
+          if (!WEB3FORMS_ACCESS_KEY || WEB3FORMS_ACCESS_KEY === 'YOUR_WEB3FORMS_ACCESS_KEY') {
+            showFeedback('이메일 발송 설정(Web3Forms Access Key)이 아직 완료되지 않아 신청서를 전송할 수 없습니다. 관리자에게 문의해 주세요.', true);
+            return;
+          }
+
+          isSubmitting = true;
+          if (consultSubmitBtn) consultSubmitBtn.disabled = true;
+          if (consultSubmitLabel) consultSubmitLabel.textContent = '전송 중...';
+          showFeedback('상담 신청 내용을 전송하고 있습니다...', false);
+
+          fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'Accept': 'application/json'
+            },
+            body: JSON.stringify({
+              access_key: WEB3FORMS_ACCESS_KEY,
+              subject: '[GLOBAL TALK ENGLISH] 무료 상담 신청 - ' + name,
+              from_name: 'GLOBAL TALK ENGLISH',
+              replyto: email,
+              name: name,
+              phone: phone,
+              email: email,
+              level: level,
+              course: course,
+              message: message
+            })
+          })
+            .then(function (res) {
+              return res.json().then(function (data) {
+                return { ok: res.ok, data: data };
+              });
+            })
+            .then(function (result) {
+              if (!result.ok || !result.data || result.data.success !== true) {
+                throw new Error((result.data && result.data.message) || '이메일 발송 응답 오류');
+              }
+              showFeedback('무료 상담 신청이 정상적으로 발송되었습니다. 담당 컨설턴트 확인 후 빠르게 연락드리겠습니다.', false);
+              consultForm.reset();
+            })
+            .catch(function () {
+              showFeedback('이메일 발송에 실패했습니다. 잠시 후 다시 시도하시거나 대표전화(02-0000-0000)로 문의해 주세요.', true);
+            })
+            .finally(function () {
+              isSubmitting = false;
+              if (consultSubmitBtn) consultSubmitBtn.disabled = false;
+              if (consultSubmitLabel) consultSubmitLabel.textContent = '무료 상담 신청하기';
+            });
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
