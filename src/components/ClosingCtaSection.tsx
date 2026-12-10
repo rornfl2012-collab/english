@@ -6,10 +6,10 @@ import {
   type ConsultCourseOption,
 } from '../data/siteData';
 
-// ※ 실제 메일 발송을 위해 환경 변수(VITE_WEB3FORMS_ACCESS_KEY) 또는 아래 값에
-// https://web3forms.com 에서 발급받은 공개용 Access Key를 입력해야 합니다.
+// ※ 환경 변수(VITE_WEB3FORMS_ACCESS_KEY)가 설정되어 있으면 우선 사용하며,
+// 미설정 시 Stitch에 입력된 공개용 Web3Forms Access Key를 사용합니다.
 const WEB3FORMS_ACCESS_KEY =
-  import.meta.env.VITE_WEB3FORMS_ACCESS_KEY || 'YOUR_WEB3FORMS_ACCESS_KEY';
+  import.meta.env.VITE_WEB3FORMS_ACCESS_KEY || 'a38e8591-7358-431b-bc2e-6db336d2bd75';
 
 interface ClosingCtaSectionProps {
   selectedCourse: ConsultCourseOption | '';
